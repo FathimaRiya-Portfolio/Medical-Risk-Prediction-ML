@@ -9,13 +9,13 @@ This repository contains a collection of machine learning projects focused on me
 
 Projects Included
 
-1. Breast Cancer Tumor Classification
+1. Breast Cancer Tumor Classification:
 Developed a classification model to distinguish between benign and malignant tumors based on clinical features, supporting early diagnosis and treatment planning.
 
-2. Sepsis Risk Prediction
+2. Sepsis Risk Prediction:
 Built predictive models to identify patients at risk of sepsis using physiological and clinical indicators, enabling early intervention and improved patient outcomes.
 
-3. Fetal Health Classification
+3. Fetal Health Classification:
 Applied machine learning techniques to classify fetal health status using cardiotocography-related features, supporting prenatal risk assessment.
 
 Common Methodology
